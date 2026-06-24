@@ -1,0 +1,3 @@
+Python is easy to learn.
+Python supports file handling.
+Practice Python coding daily.

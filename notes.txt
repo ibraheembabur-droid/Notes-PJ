@@ -1,0 +1,5 @@
+Python is easy to learn.
+Buy groceries tomorrow.
+Python supports file handling.
+Meeting at 3 PM.
+Practice Python coding daily.
